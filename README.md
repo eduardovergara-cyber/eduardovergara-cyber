@@ -18,7 +18,6 @@ Busco mi primer rol como **Junior SysAdmin Linux**, **Soporte de Infraestructura
 ## 🎯 En lo que estoy ahora
 
 - 🔨 Construyendo **ssh-log-analyzer**, mi primera herramienta de seguridad en Python
-- 📦 Completando mis [dotfiles de bspwm](https://github.com/eduardovergara-cyber/dotfiles-bspwm) (polybar y picom)
 - ☁️ Aprendiendo **AWS**
 
 ## 📂 Proyectos
@@ -26,7 +25,7 @@ Busco mi primer rol como **Junior SysAdmin Linux**, **Soporte de Infraestructura
 | Proyecto | Qué es | Tecnologías | Estado |
 |----------|--------|-------------|--------|
 | [**overthewire-bandit**](https://github.com/eduardovergara-cyber/overthewire-bandit) | Bandit completo (0 → 33): conceptos de seguridad en Linux y por qué importan | Linux · SSH · Bash · Git | ✅ Completo |
-| [**dotfiles-bspwm**](https://github.com/eduardovergara-cyber/dotfiles-bspwm) | Mi entorno de trabajo en Arch y Parrot: bspwm, sxhkd, kitty y rofi | Linux · Bash | 🔨 En progreso |
+| [**dotfiles-bspwm**](https://github.com/eduardovergara-cyber/dotfiles-bspwm) | Mi entorno en Arch y Parrot: bspwm, sxhkd, polybar con scripts propios de red y VPN, picom y rofi | Linux · Bash | ✅ Publicado |
 | **ssh-log-analyzer** | Analiza `auth.log` y detecta intentos de fuerza bruta por SSH | Python | 🔨 En desarrollo |
 | **linux-audit** | Audita usuarios, servicios, puertos y permisos de un servidor y genera un reporte | Bash | 📋 Planificado |
 
